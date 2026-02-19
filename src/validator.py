@@ -5,5 +5,5 @@ def v2():
 def v3():
     pass
 # dummy
-def validate_data(data)
+def validate_data(data):
     return data

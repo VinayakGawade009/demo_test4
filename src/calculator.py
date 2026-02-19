@@ -1,3 +1,3 @@
 def add(a, b):
-    # Logic error: returning subtraction instead of addition
-    return a - b
+    # Fixed logic error: now correctly returning addition
+    return a + b

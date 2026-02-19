@@ -12,4 +12,3 @@ def dummy_v6():
     pass
 def dummy_v7():
     pass
-import os
